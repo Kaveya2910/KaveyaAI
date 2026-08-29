@@ -1,0 +1,1200 @@
+2026-08-29 08:39:46,885 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:46,891 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:46,891 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:46,915 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:46,916 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:46,916 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:46,917 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:46,917 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:46,917 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:46,917 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:46,917 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:46,917 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:46,917 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:46,919 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38285 using 0 to output -3
+2026-08-29 08:39:46,972 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:41665/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:46,973 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:41665
+2026-08-29 08:39:47,040 - urllib3.connectionpool - DEBUG - http://localhost:41665 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:47,040 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x60e0aa121f5a \u003Cunknown>\n#1 0x60e0a9a8a499 \u003Cunknown>\n#2 0x60e0a9ac94c7 \u003Cunknown>\n#3 0x60e0a9ac4e5e \u003Cunknown>\n#4 0x60e0a9b1467e \u003Cunknown>\n#5 0x60e0a9b13d6c \u003Cunknown>\n#6 0x60e0a9ad381b \u003Cunknown>\n#7 0x60e0a9ad4601 \u003Cunknown>\n#8 0x60e0aa0e6120 \u003Cunknown>\n#9 0x60e0aa0e479a \u003Cunknown>\n#10 0x60e0aa0cf4e5 \u003Cunknown>\n#11 0x60e0aa0e545a \u003Cunknown>\n#12 0x60e0aa0b87d0 \u003Cunknown>\n#13 0x60e0aa10d048 \u003Cunknown>\n#14 0x60e0aa10d1e5 \u003Cunknown>\n#15 0x60e0aa120ae3 \u003Cunknown>\n#16 0x7b68e5074aa4 \u003Cunknown>\n#17 0x7b68e5101c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:47,041 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:47,106 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x60e0aa121f5a <unknown>
+#1 0x60e0a9a8a499 <unknown>
+#2 0x60e0a9ac94c7 <unknown>
+#3 0x60e0a9ac4e5e <unknown>
+#4 0x60e0a9b1467e <unknown>
+#5 0x60e0a9b13d6c <unknown>
+#6 0x60e0a9ad381b <unknown>
+#7 0x60e0a9ad4601 <unknown>
+#8 0x60e0aa0e6120 <unknown>
+#9 0x60e0aa0e479a <unknown>
+#10 0x60e0aa0cf4e5 <unknown>
+#11 0x60e0aa0e545a <unknown>
+#12 0x60e0aa0b87d0 <unknown>
+#13 0x60e0aa10d048 <unknown>
+#14 0x60e0aa10d1e5 <unknown>
+#15 0x60e0aa120ae3 <unknown>
+#16 0x7b68e5074aa4 <unknown>
+#17 0x7b68e5101c6c <unknown>
+
+2026-08-29 08:39:47,113 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:47,114 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:47,114 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:47,128 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:47,129 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:47,129 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:47,129 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:47,129 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,129 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,130 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:47,130 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:47,130 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:47,130 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,131 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38296 using 0 to output -3
+2026-08-29 08:39:47,211 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:32959/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:47,213 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:32959
+2026-08-29 08:39:47,298 - urllib3.connectionpool - DEBUG - http://localhost:32959 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:47,298 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5608c241cf5a \u003Cunknown>\n#1 0x5608c1d85499 \u003Cunknown>\n#2 0x5608c1dc44c7 \u003Cunknown>\n#3 0x5608c1dbfe5e \u003Cunknown>\n#4 0x5608c1e0f67e \u003Cunknown>\n#5 0x5608c1e0ed6c \u003Cunknown>\n#6 0x5608c1dce81b \u003Cunknown>\n#7 0x5608c1dcf601 \u003Cunknown>\n#8 0x5608c23e1120 \u003Cunknown>\n#9 0x5608c23df79a \u003Cunknown>\n#10 0x5608c23ca4e5 \u003Cunknown>\n#11 0x5608c23e045a \u003Cunknown>\n#12 0x5608c23b37d0 \u003Cunknown>\n#13 0x5608c2408048 \u003Cunknown>\n#14 0x5608c24081e5 \u003Cunknown>\n#15 0x5608c241bae3 \u003Cunknown>\n#16 0x794ccb42baa4 \u003Cunknown>\n#17 0x794ccb4b8c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:47,298 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:47,341 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5608c241cf5a <unknown>
+#1 0x5608c1d85499 <unknown>
+#2 0x5608c1dc44c7 <unknown>
+#3 0x5608c1dbfe5e <unknown>
+#4 0x5608c1e0f67e <unknown>
+#5 0x5608c1e0ed6c <unknown>
+#6 0x5608c1dce81b <unknown>
+#7 0x5608c1dcf601 <unknown>
+#8 0x5608c23e1120 <unknown>
+#9 0x5608c23df79a <unknown>
+#10 0x5608c23ca4e5 <unknown>
+#11 0x5608c23e045a <unknown>
+#12 0x5608c23b37d0 <unknown>
+#13 0x5608c2408048 <unknown>
+#14 0x5608c24081e5 <unknown>
+#15 0x5608c241bae3 <unknown>
+#16 0x794ccb42baa4 <unknown>
+#17 0x794ccb4b8c6c <unknown>
+
+2026-08-29 08:39:47,351 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:47,352 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:47,352 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:47,386 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:47,386 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:47,387 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:47,388 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:47,388 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,388 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,388 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:47,389 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:47,389 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:47,389 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,392 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38308 using 0 to output -3
+2026-08-29 08:39:47,556 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:53573/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:47,563 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:53573
+2026-08-29 08:39:47,685 - urllib3.connectionpool - DEBUG - http://localhost:53573 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:47,685 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5e8dc45f6f5a \u003Cunknown>\n#1 0x5e8dc3f5f499 \u003Cunknown>\n#2 0x5e8dc3f9e4c7 \u003Cunknown>\n#3 0x5e8dc3f99e5e \u003Cunknown>\n#4 0x5e8dc3fe967e \u003Cunknown>\n#5 0x5e8dc3fe8d6c \u003Cunknown>\n#6 0x5e8dc3fa881b \u003Cunknown>\n#7 0x5e8dc3fa9601 \u003Cunknown>\n#8 0x5e8dc45bb120 \u003Cunknown>\n#9 0x5e8dc45b979a \u003Cunknown>\n#10 0x5e8dc45a44e5 \u003Cunknown>\n#11 0x5e8dc45ba45a \u003Cunknown>\n#12 0x5e8dc458d7d0 \u003Cunknown>\n#13 0x5e8dc45e2048 \u003Cunknown>\n#14 0x5e8dc45e21e5 \u003Cunknown>\n#15 0x5e8dc45f5ae3 \u003Cunknown>\n#16 0x72ff6ef85aa4 \u003Cunknown>\n#17 0x72ff6f012c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:47,686 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:47,767 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5e8dc45f6f5a <unknown>
+#1 0x5e8dc3f5f499 <unknown>
+#2 0x5e8dc3f9e4c7 <unknown>
+#3 0x5e8dc3f99e5e <unknown>
+#4 0x5e8dc3fe967e <unknown>
+#5 0x5e8dc3fe8d6c <unknown>
+#6 0x5e8dc3fa881b <unknown>
+#7 0x5e8dc3fa9601 <unknown>
+#8 0x5e8dc45bb120 <unknown>
+#9 0x5e8dc45b979a <unknown>
+#10 0x5e8dc45a44e5 <unknown>
+#11 0x5e8dc45ba45a <unknown>
+#12 0x5e8dc458d7d0 <unknown>
+#13 0x5e8dc45e2048 <unknown>
+#14 0x5e8dc45e21e5 <unknown>
+#15 0x5e8dc45f5ae3 <unknown>
+#16 0x72ff6ef85aa4 <unknown>
+#17 0x72ff6f012c6c <unknown>
+
+2026-08-29 08:39:47,783 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:47,784 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:47,785 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:47,808 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:47,808 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:47,808 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:47,808 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:47,809 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,809 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,809 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:47,809 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:47,809 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:47,809 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:47,811 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38340 using 0 to output -3
+2026-08-29 08:39:47,891 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:48557/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:47,893 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:48557
+2026-08-29 08:39:47,959 - urllib3.connectionpool - DEBUG - http://localhost:48557 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:47,960 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x62b9b1ba2f5a \u003Cunknown>\n#1 0x62b9b150b499 \u003Cunknown>\n#2 0x62b9b154a4c7 \u003Cunknown>\n#3 0x62b9b1545e5e \u003Cunknown>\n#4 0x62b9b159567e \u003Cunknown>\n#5 0x62b9b1594d6c \u003Cunknown>\n#6 0x62b9b155481b \u003Cunknown>\n#7 0x62b9b1555601 \u003Cunknown>\n#8 0x62b9b1b67120 \u003Cunknown>\n#9 0x62b9b1b6579a \u003Cunknown>\n#10 0x62b9b1b504e5 \u003Cunknown>\n#11 0x62b9b1b6645a \u003Cunknown>\n#12 0x62b9b1b397d0 \u003Cunknown>\n#13 0x62b9b1b8e048 \u003Cunknown>\n#14 0x62b9b1b8e1e5 \u003Cunknown>\n#15 0x62b9b1ba1ae3 \u003Cunknown>\n#16 0x755c0a3cfaa4 \u003Cunknown>\n#17 0x755c0a45cc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:47,961 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:47,998 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x62b9b1ba2f5a <unknown>
+#1 0x62b9b150b499 <unknown>
+#2 0x62b9b154a4c7 <unknown>
+#3 0x62b9b1545e5e <unknown>
+#4 0x62b9b159567e <unknown>
+#5 0x62b9b1594d6c <unknown>
+#6 0x62b9b155481b <unknown>
+#7 0x62b9b1555601 <unknown>
+#8 0x62b9b1b67120 <unknown>
+#9 0x62b9b1b6579a <unknown>
+#10 0x62b9b1b504e5 <unknown>
+#11 0x62b9b1b6645a <unknown>
+#12 0x62b9b1b397d0 <unknown>
+#13 0x62b9b1b8e048 <unknown>
+#14 0x62b9b1b8e1e5 <unknown>
+#15 0x62b9b1ba1ae3 <unknown>
+#16 0x755c0a3cfaa4 <unknown>
+#17 0x755c0a45cc6c <unknown>
+
+2026-08-29 08:39:48,004 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:48,005 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:48,005 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:48,019 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:48,019 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:48,019 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:48,020 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:48,020 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,020 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,020 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:48,020 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:48,020 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:48,020 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,022 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38361 using 0 to output -3
+2026-08-29 08:39:48,060 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:51377/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:48,061 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:51377
+2026-08-29 08:39:48,129 - urllib3.connectionpool - DEBUG - http://localhost:51377 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:48,129 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5a92aff0cf5a \u003Cunknown>\n#1 0x5a92af875499 \u003Cunknown>\n#2 0x5a92af8b44c7 \u003Cunknown>\n#3 0x5a92af8afe5e \u003Cunknown>\n#4 0x5a92af8ff67e \u003Cunknown>\n#5 0x5a92af8fed6c \u003Cunknown>\n#6 0x5a92af8be81b \u003Cunknown>\n#7 0x5a92af8bf601 \u003Cunknown>\n#8 0x5a92afed1120 \u003Cunknown>\n#9 0x5a92afecf79a \u003Cunknown>\n#10 0x5a92afeba4e5 \u003Cunknown>\n#11 0x5a92afed045a \u003Cunknown>\n#12 0x5a92afea37d0 \u003Cunknown>\n#13 0x5a92afef8048 \u003Cunknown>\n#14 0x5a92afef81e5 \u003Cunknown>\n#15 0x5a92aff0bae3 \u003Cunknown>\n#16 0x7ee6628b6aa4 \u003Cunknown>\n#17 0x7ee662943c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:48,130 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:48,160 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5a92aff0cf5a <unknown>
+#1 0x5a92af875499 <unknown>
+#2 0x5a92af8b44c7 <unknown>
+#3 0x5a92af8afe5e <unknown>
+#4 0x5a92af8ff67e <unknown>
+#5 0x5a92af8fed6c <unknown>
+#6 0x5a92af8be81b <unknown>
+#7 0x5a92af8bf601 <unknown>
+#8 0x5a92afed1120 <unknown>
+#9 0x5a92afecf79a <unknown>
+#10 0x5a92afeba4e5 <unknown>
+#11 0x5a92afed045a <unknown>
+#12 0x5a92afea37d0 <unknown>
+#13 0x5a92afef8048 <unknown>
+#14 0x5a92afef81e5 <unknown>
+#15 0x5a92aff0bae3 <unknown>
+#16 0x7ee6628b6aa4 <unknown>
+#17 0x7ee662943c6c <unknown>
+
+2026-08-29 08:39:48,171 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:48,172 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:48,173 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:48,189 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:48,189 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:48,190 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:48,190 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:48,191 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,191 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,191 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:48,191 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:48,191 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:48,191 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,193 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38372 using 0 to output -3
+2026-08-29 08:39:48,225 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:43609/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:48,226 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:43609
+2026-08-29 08:39:48,291 - urllib3.connectionpool - DEBUG - http://localhost:43609 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:48,291 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x61a0ac3fbf5a \u003Cunknown>\n#1 0x61a0abd64499 \u003Cunknown>\n#2 0x61a0abda34c7 \u003Cunknown>\n#3 0x61a0abd9ee5e \u003Cunknown>\n#4 0x61a0abdee67e \u003Cunknown>\n#5 0x61a0abdedd6c \u003Cunknown>\n#6 0x61a0abdad81b \u003Cunknown>\n#7 0x61a0abdae601 \u003Cunknown>\n#8 0x61a0ac3c0120 \u003Cunknown>\n#9 0x61a0ac3be79a \u003Cunknown>\n#10 0x61a0ac3a94e5 \u003Cunknown>\n#11 0x61a0ac3bf45a \u003Cunknown>\n#12 0x61a0ac3927d0 \u003Cunknown>\n#13 0x61a0ac3e7048 \u003Cunknown>\n#14 0x61a0ac3e71e5 \u003Cunknown>\n#15 0x61a0ac3faae3 \u003Cunknown>\n#16 0x70acd6ec9aa4 \u003Cunknown>\n#17 0x70acd6f56c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:48,291 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:48,319 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x61a0ac3fbf5a <unknown>
+#1 0x61a0abd64499 <unknown>
+#2 0x61a0abda34c7 <unknown>
+#3 0x61a0abd9ee5e <unknown>
+#4 0x61a0abdee67e <unknown>
+#5 0x61a0abdedd6c <unknown>
+#6 0x61a0abdad81b <unknown>
+#7 0x61a0abdae601 <unknown>
+#8 0x61a0ac3c0120 <unknown>
+#9 0x61a0ac3be79a <unknown>
+#10 0x61a0ac3a94e5 <unknown>
+#11 0x61a0ac3bf45a <unknown>
+#12 0x61a0ac3927d0 <unknown>
+#13 0x61a0ac3e7048 <unknown>
+#14 0x61a0ac3e71e5 <unknown>
+#15 0x61a0ac3faae3 <unknown>
+#16 0x70acd6ec9aa4 <unknown>
+#17 0x70acd6f56c6c <unknown>
+
+2026-08-29 08:39:48,333 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:48,334 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:48,334 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:48,349 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:48,349 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:48,349 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:48,349 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:48,349 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,350 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,350 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:48,350 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:48,350 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:48,350 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,351 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38384 using 0 to output -3
+2026-08-29 08:39:48,394 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:48063/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:48,394 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:48063
+2026-08-29 08:39:48,456 - urllib3.connectionpool - DEBUG - http://localhost:48063 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:48,457 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x6534f6bb7f5a \u003Cunknown>\n#1 0x6534f6520499 \u003Cunknown>\n#2 0x6534f655f4c7 \u003Cunknown>\n#3 0x6534f655ae5e \u003Cunknown>\n#4 0x6534f65aa67e \u003Cunknown>\n#5 0x6534f65a9d6c \u003Cunknown>\n#6 0x6534f656981b \u003Cunknown>\n#7 0x6534f656a601 \u003Cunknown>\n#8 0x6534f6b7c120 \u003Cunknown>\n#9 0x6534f6b7a79a \u003Cunknown>\n#10 0x6534f6b654e5 \u003Cunknown>\n#11 0x6534f6b7b45a \u003Cunknown>\n#12 0x6534f6b4e7d0 \u003Cunknown>\n#13 0x6534f6ba3048 \u003Cunknown>\n#14 0x6534f6ba31e5 \u003Cunknown>\n#15 0x6534f6bb6ae3 \u003Cunknown>\n#16 0x774fdf263aa4 \u003Cunknown>\n#17 0x774fdf2f0c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:48,457 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:48,499 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x6534f6bb7f5a <unknown>
+#1 0x6534f6520499 <unknown>
+#2 0x6534f655f4c7 <unknown>
+#3 0x6534f655ae5e <unknown>
+#4 0x6534f65aa67e <unknown>
+#5 0x6534f65a9d6c <unknown>
+#6 0x6534f656981b <unknown>
+#7 0x6534f656a601 <unknown>
+#8 0x6534f6b7c120 <unknown>
+#9 0x6534f6b7a79a <unknown>
+#10 0x6534f6b654e5 <unknown>
+#11 0x6534f6b7b45a <unknown>
+#12 0x6534f6b4e7d0 <unknown>
+#13 0x6534f6ba3048 <unknown>
+#14 0x6534f6ba31e5 <unknown>
+#15 0x6534f6bb6ae3 <unknown>
+#16 0x774fdf263aa4 <unknown>
+#17 0x774fdf2f0c6c <unknown>
+
+2026-08-29 08:39:48,505 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:48,505 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:48,506 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:48,520 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:48,521 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:48,521 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:48,521 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:48,521 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,521 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,522 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:48,522 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:48,522 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:48,522 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,526 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38395 using 0 to output -3
+2026-08-29 08:39:48,561 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50991/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:48,563 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:50991
+2026-08-29 08:39:48,628 - urllib3.connectionpool - DEBUG - http://localhost:50991 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:48,628 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x582866348f5a \u003Cunknown>\n#1 0x582865cb1499 \u003Cunknown>\n#2 0x582865cf04c7 \u003Cunknown>\n#3 0x582865cebe5e \u003Cunknown>\n#4 0x582865d3b67e \u003Cunknown>\n#5 0x582865d3ad6c \u003Cunknown>\n#6 0x582865cfa81b \u003Cunknown>\n#7 0x582865cfb601 \u003Cunknown>\n#8 0x58286630d120 \u003Cunknown>\n#9 0x58286630b79a \u003Cunknown>\n#10 0x5828662f64e5 \u003Cunknown>\n#11 0x58286630c45a \u003Cunknown>\n#12 0x5828662df7d0 \u003Cunknown>\n#13 0x582866334048 \u003Cunknown>\n#14 0x5828663341e5 \u003Cunknown>\n#15 0x582866347ae3 \u003Cunknown>\n#16 0x7bd50b194aa4 \u003Cunknown>\n#17 0x7bd50b221c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:48,628 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:48,656 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x582866348f5a <unknown>
+#1 0x582865cb1499 <unknown>
+#2 0x582865cf04c7 <unknown>
+#3 0x582865cebe5e <unknown>
+#4 0x582865d3b67e <unknown>
+#5 0x582865d3ad6c <unknown>
+#6 0x582865cfa81b <unknown>
+#7 0x582865cfb601 <unknown>
+#8 0x58286630d120 <unknown>
+#9 0x58286630b79a <unknown>
+#10 0x5828662f64e5 <unknown>
+#11 0x58286630c45a <unknown>
+#12 0x5828662df7d0 <unknown>
+#13 0x582866334048 <unknown>
+#14 0x5828663341e5 <unknown>
+#15 0x582866347ae3 <unknown>
+#16 0x7bd50b194aa4 <unknown>
+#17 0x7bd50b221c6c <unknown>
+
+2026-08-29 08:39:48,663 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:48,664 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:48,664 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:48,682 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:48,682 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:48,682 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:48,683 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:48,683 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,683 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,683 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:48,684 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:48,684 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:48,684 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,686 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38406 using 0 to output -3
+2026-08-29 08:39:48,723 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:34783/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:48,724 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:34783
+2026-08-29 08:39:48,792 - urllib3.connectionpool - DEBUG - http://localhost:34783 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:48,793 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x637df3679f5a \u003Cunknown>\n#1 0x637df2fe2499 \u003Cunknown>\n#2 0x637df30214c7 \u003Cunknown>\n#3 0x637df301ce5e \u003Cunknown>\n#4 0x637df306c67e \u003Cunknown>\n#5 0x637df306bd6c \u003Cunknown>\n#6 0x637df302b81b \u003Cunknown>\n#7 0x637df302c601 \u003Cunknown>\n#8 0x637df363e120 \u003Cunknown>\n#9 0x637df363c79a \u003Cunknown>\n#10 0x637df36274e5 \u003Cunknown>\n#11 0x637df363d45a \u003Cunknown>\n#12 0x637df36107d0 \u003Cunknown>\n#13 0x637df3665048 \u003Cunknown>\n#14 0x637df36651e5 \u003Cunknown>\n#15 0x637df3678ae3 \u003Cunknown>\n#16 0x7d2330ab2aa4 \u003Cunknown>\n#17 0x7d2330b3fc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:48,793 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:48,825 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x637df3679f5a <unknown>
+#1 0x637df2fe2499 <unknown>
+#2 0x637df30214c7 <unknown>
+#3 0x637df301ce5e <unknown>
+#4 0x637df306c67e <unknown>
+#5 0x637df306bd6c <unknown>
+#6 0x637df302b81b <unknown>
+#7 0x637df302c601 <unknown>
+#8 0x637df363e120 <unknown>
+#9 0x637df363c79a <unknown>
+#10 0x637df36274e5 <unknown>
+#11 0x637df363d45a <unknown>
+#12 0x637df36107d0 <unknown>
+#13 0x637df3665048 <unknown>
+#14 0x637df36651e5 <unknown>
+#15 0x637df3678ae3 <unknown>
+#16 0x7d2330ab2aa4 <unknown>
+#17 0x7d2330b3fc6c <unknown>
+
+2026-08-29 08:39:48,835 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:48,835 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:48,836 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:48,850 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:48,850 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:48,850 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:48,851 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:48,851 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,851 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,851 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:48,851 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:48,851 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:48,852 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:48,853 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38417 using 0 to output -3
+2026-08-29 08:39:48,897 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:54673/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:48,897 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:54673
+2026-08-29 08:39:48,961 - urllib3.connectionpool - DEBUG - http://localhost:54673 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:48,961 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x583dcb762f5a \u003Cunknown>\n#1 0x583dcb0cb499 \u003Cunknown>\n#2 0x583dcb10a4c7 \u003Cunknown>\n#3 0x583dcb105e5e \u003Cunknown>\n#4 0x583dcb15567e \u003Cunknown>\n#5 0x583dcb154d6c \u003Cunknown>\n#6 0x583dcb11481b \u003Cunknown>\n#7 0x583dcb115601 \u003Cunknown>\n#8 0x583dcb727120 \u003Cunknown>\n#9 0x583dcb72579a \u003Cunknown>\n#10 0x583dcb7104e5 \u003Cunknown>\n#11 0x583dcb72645a \u003Cunknown>\n#12 0x583dcb6f97d0 \u003Cunknown>\n#13 0x583dcb74e048 \u003Cunknown>\n#14 0x583dcb74e1e5 \u003Cunknown>\n#15 0x583dcb761ae3 \u003Cunknown>\n#16 0x79a8a9e5aaa4 \u003Cunknown>\n#17 0x79a8a9ee7c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:48,962 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:48,996 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x583dcb762f5a <unknown>
+#1 0x583dcb0cb499 <unknown>
+#2 0x583dcb10a4c7 <unknown>
+#3 0x583dcb105e5e <unknown>
+#4 0x583dcb15567e <unknown>
+#5 0x583dcb154d6c <unknown>
+#6 0x583dcb11481b <unknown>
+#7 0x583dcb115601 <unknown>
+#8 0x583dcb727120 <unknown>
+#9 0x583dcb72579a <unknown>
+#10 0x583dcb7104e5 <unknown>
+#11 0x583dcb72645a <unknown>
+#12 0x583dcb6f97d0 <unknown>
+#13 0x583dcb74e048 <unknown>
+#14 0x583dcb74e1e5 <unknown>
+#15 0x583dcb761ae3 <unknown>
+#16 0x79a8a9e5aaa4 <unknown>
+#17 0x79a8a9ee7c6c <unknown>
+
+2026-08-29 08:39:49,005 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:49,006 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:49,007 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:49,023 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:49,023 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:49,023 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:49,024 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:49,024 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,024 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,024 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:49,024 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:49,024 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:49,024 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,025 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38428 using 0 to output -3
+2026-08-29 08:39:49,068 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:49077/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:49,069 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:49077
+2026-08-29 08:39:49,135 - urllib3.connectionpool - DEBUG - http://localhost:49077 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:49,136 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5c6d2e976f5a \u003Cunknown>\n#1 0x5c6d2e2df499 \u003Cunknown>\n#2 0x5c6d2e31e4c7 \u003Cunknown>\n#3 0x5c6d2e319e5e \u003Cunknown>\n#4 0x5c6d2e36967e \u003Cunknown>\n#5 0x5c6d2e368d6c \u003Cunknown>\n#6 0x5c6d2e32881b \u003Cunknown>\n#7 0x5c6d2e329601 \u003Cunknown>\n#8 0x5c6d2e93b120 \u003Cunknown>\n#9 0x5c6d2e93979a \u003Cunknown>\n#10 0x5c6d2e9244e5 \u003Cunknown>\n#11 0x5c6d2e93a45a \u003Cunknown>\n#12 0x5c6d2e90d7d0 \u003Cunknown>\n#13 0x5c6d2e962048 \u003Cunknown>\n#14 0x5c6d2e9621e5 \u003Cunknown>\n#15 0x5c6d2e975ae3 \u003Cunknown>\n#16 0x77fad0a39aa4 \u003Cunknown>\n#17 0x77fad0ac6c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:49,136 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:49,168 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5c6d2e976f5a <unknown>
+#1 0x5c6d2e2df499 <unknown>
+#2 0x5c6d2e31e4c7 <unknown>
+#3 0x5c6d2e319e5e <unknown>
+#4 0x5c6d2e36967e <unknown>
+#5 0x5c6d2e368d6c <unknown>
+#6 0x5c6d2e32881b <unknown>
+#7 0x5c6d2e329601 <unknown>
+#8 0x5c6d2e93b120 <unknown>
+#9 0x5c6d2e93979a <unknown>
+#10 0x5c6d2e9244e5 <unknown>
+#11 0x5c6d2e93a45a <unknown>
+#12 0x5c6d2e90d7d0 <unknown>
+#13 0x5c6d2e962048 <unknown>
+#14 0x5c6d2e9621e5 <unknown>
+#15 0x5c6d2e975ae3 <unknown>
+#16 0x77fad0a39aa4 <unknown>
+#17 0x77fad0ac6c6c <unknown>
+
+2026-08-29 08:39:49,176 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:49,177 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:49,177 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:49,193 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:49,194 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:49,194 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:49,194 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:49,194 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,195 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,195 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:49,195 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:49,195 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:49,195 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,198 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38439 using 0 to output -3
+2026-08-29 08:39:49,238 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:46277/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:49,238 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:46277
+2026-08-29 08:39:49,302 - urllib3.connectionpool - DEBUG - http://localhost:46277 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:49,302 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x634f252a0f5a \u003Cunknown>\n#1 0x634f24c09499 \u003Cunknown>\n#2 0x634f24c484c7 \u003Cunknown>\n#3 0x634f24c43e5e \u003Cunknown>\n#4 0x634f24c9367e \u003Cunknown>\n#5 0x634f24c92d6c \u003Cunknown>\n#6 0x634f24c5281b \u003Cunknown>\n#7 0x634f24c53601 \u003Cunknown>\n#8 0x634f25265120 \u003Cunknown>\n#9 0x634f2526379a \u003Cunknown>\n#10 0x634f2524e4e5 \u003Cunknown>\n#11 0x634f2526445a \u003Cunknown>\n#12 0x634f252377d0 \u003Cunknown>\n#13 0x634f2528c048 \u003Cunknown>\n#14 0x634f2528c1e5 \u003Cunknown>\n#15 0x634f2529fae3 \u003Cunknown>\n#16 0x799f07f7baa4 \u003Cunknown>\n#17 0x799f08008c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:49,303 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:49,351 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x634f252a0f5a <unknown>
+#1 0x634f24c09499 <unknown>
+#2 0x634f24c484c7 <unknown>
+#3 0x634f24c43e5e <unknown>
+#4 0x634f24c9367e <unknown>
+#5 0x634f24c92d6c <unknown>
+#6 0x634f24c5281b <unknown>
+#7 0x634f24c53601 <unknown>
+#8 0x634f25265120 <unknown>
+#9 0x634f2526379a <unknown>
+#10 0x634f2524e4e5 <unknown>
+#11 0x634f2526445a <unknown>
+#12 0x634f252377d0 <unknown>
+#13 0x634f2528c048 <unknown>
+#14 0x634f2528c1e5 <unknown>
+#15 0x634f2529fae3 <unknown>
+#16 0x799f07f7baa4 <unknown>
+#17 0x799f08008c6c <unknown>
+
+2026-08-29 08:39:49,370 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:49,371 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:49,372 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:49,393 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:49,393 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:49,393 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:49,394 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:49,394 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,394 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,394 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:49,394 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:49,394 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:49,394 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,397 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38451 using 0 to output -3
+2026-08-29 08:39:49,432 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:53495/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:49,432 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:53495
+2026-08-29 08:39:49,495 - urllib3.connectionpool - DEBUG - http://localhost:53495 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:49,495 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5e6cb3afbf5a \u003Cunknown>\n#1 0x5e6cb3464499 \u003Cunknown>\n#2 0x5e6cb34a34c7 \u003Cunknown>\n#3 0x5e6cb349ee5e \u003Cunknown>\n#4 0x5e6cb34ee67e \u003Cunknown>\n#5 0x5e6cb34edd6c \u003Cunknown>\n#6 0x5e6cb34ad81b \u003Cunknown>\n#7 0x5e6cb34ae601 \u003Cunknown>\n#8 0x5e6cb3ac0120 \u003Cunknown>\n#9 0x5e6cb3abe79a \u003Cunknown>\n#10 0x5e6cb3aa94e5 \u003Cunknown>\n#11 0x5e6cb3abf45a \u003Cunknown>\n#12 0x5e6cb3a927d0 \u003Cunknown>\n#13 0x5e6cb3ae7048 \u003Cunknown>\n#14 0x5e6cb3ae71e5 \u003Cunknown>\n#15 0x5e6cb3afaae3 \u003Cunknown>\n#16 0x736f2008baa4 \u003Cunknown>\n#17 0x736f20118c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:49,496 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:49,523 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5e6cb3afbf5a <unknown>
+#1 0x5e6cb3464499 <unknown>
+#2 0x5e6cb34a34c7 <unknown>
+#3 0x5e6cb349ee5e <unknown>
+#4 0x5e6cb34ee67e <unknown>
+#5 0x5e6cb34edd6c <unknown>
+#6 0x5e6cb34ad81b <unknown>
+#7 0x5e6cb34ae601 <unknown>
+#8 0x5e6cb3ac0120 <unknown>
+#9 0x5e6cb3abe79a <unknown>
+#10 0x5e6cb3aa94e5 <unknown>
+#11 0x5e6cb3abf45a <unknown>
+#12 0x5e6cb3a927d0 <unknown>
+#13 0x5e6cb3ae7048 <unknown>
+#14 0x5e6cb3ae71e5 <unknown>
+#15 0x5e6cb3afaae3 <unknown>
+#16 0x736f2008baa4 <unknown>
+#17 0x736f20118c6c <unknown>
+
+2026-08-29 08:39:49,529 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:49,529 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:49,529 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:49,543 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:49,544 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:49,544 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:49,544 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:49,544 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,544 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,544 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:49,544 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:49,545 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:49,545 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,546 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38462 using 0 to output -3
+2026-08-29 08:39:49,593 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:60351/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:49,593 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:60351
+2026-08-29 08:39:49,662 - urllib3.connectionpool - DEBUG - http://localhost:60351 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:49,662 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5845522d2f5a \u003Cunknown>\n#1 0x584551c3b499 \u003Cunknown>\n#2 0x584551c7a4c7 \u003Cunknown>\n#3 0x584551c75e5e \u003Cunknown>\n#4 0x584551cc567e \u003Cunknown>\n#5 0x584551cc4d6c \u003Cunknown>\n#6 0x584551c8481b \u003Cunknown>\n#7 0x584551c85601 \u003Cunknown>\n#8 0x584552297120 \u003Cunknown>\n#9 0x58455229579a \u003Cunknown>\n#10 0x5845522804e5 \u003Cunknown>\n#11 0x58455229645a \u003Cunknown>\n#12 0x5845522697d0 \u003Cunknown>\n#13 0x5845522be048 \u003Cunknown>\n#14 0x5845522be1e5 \u003Cunknown>\n#15 0x5845522d1ae3 \u003Cunknown>\n#16 0x772befc38aa4 \u003Cunknown>\n#17 0x772befcc5c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:49,662 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:49,706 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5845522d2f5a <unknown>
+#1 0x584551c3b499 <unknown>
+#2 0x584551c7a4c7 <unknown>
+#3 0x584551c75e5e <unknown>
+#4 0x584551cc567e <unknown>
+#5 0x584551cc4d6c <unknown>
+#6 0x584551c8481b <unknown>
+#7 0x584551c85601 <unknown>
+#8 0x584552297120 <unknown>
+#9 0x58455229579a <unknown>
+#10 0x5845522804e5 <unknown>
+#11 0x58455229645a <unknown>
+#12 0x5845522697d0 <unknown>
+#13 0x5845522be048 <unknown>
+#14 0x5845522be1e5 <unknown>
+#15 0x5845522d1ae3 <unknown>
+#16 0x772befc38aa4 <unknown>
+#17 0x772befcc5c6c <unknown>
+
+2026-08-29 08:39:49,713 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:49,714 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:49,714 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:49,736 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:49,737 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:49,737 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:49,737 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:49,737 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,737 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,738 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:49,738 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:49,738 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:49,739 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,742 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38476 using 0 to output -3
+2026-08-29 08:39:49,825 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:54635/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:49,829 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:54635
+2026-08-29 08:39:49,896 - urllib3.connectionpool - DEBUG - http://localhost:54635 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:49,897 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x575d6cf51f5a \u003Cunknown>\n#1 0x575d6c8ba499 \u003Cunknown>\n#2 0x575d6c8f94c7 \u003Cunknown>\n#3 0x575d6c8f4e5e \u003Cunknown>\n#4 0x575d6c94467e \u003Cunknown>\n#5 0x575d6c943d6c \u003Cunknown>\n#6 0x575d6c90381b \u003Cunknown>\n#7 0x575d6c904601 \u003Cunknown>\n#8 0x575d6cf16120 \u003Cunknown>\n#9 0x575d6cf1479a \u003Cunknown>\n#10 0x575d6ceff4e5 \u003Cunknown>\n#11 0x575d6cf1545a \u003Cunknown>\n#12 0x575d6cee87d0 \u003Cunknown>\n#13 0x575d6cf3d048 \u003Cunknown>\n#14 0x575d6cf3d1e5 \u003Cunknown>\n#15 0x575d6cf50ae3 \u003Cunknown>\n#16 0x71e0f52ecaa4 \u003Cunknown>\n#17 0x71e0f5379c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:49,897 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:49,930 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x575d6cf51f5a <unknown>
+#1 0x575d6c8ba499 <unknown>
+#2 0x575d6c8f94c7 <unknown>
+#3 0x575d6c8f4e5e <unknown>
+#4 0x575d6c94467e <unknown>
+#5 0x575d6c943d6c <unknown>
+#6 0x575d6c90381b <unknown>
+#7 0x575d6c904601 <unknown>
+#8 0x575d6cf16120 <unknown>
+#9 0x575d6cf1479a <unknown>
+#10 0x575d6ceff4e5 <unknown>
+#11 0x575d6cf1545a <unknown>
+#12 0x575d6cee87d0 <unknown>
+#13 0x575d6cf3d048 <unknown>
+#14 0x575d6cf3d1e5 <unknown>
+#15 0x575d6cf50ae3 <unknown>
+#16 0x71e0f52ecaa4 <unknown>
+#17 0x71e0f5379c6c <unknown>
+
+2026-08-29 08:39:49,944 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:49,945 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:49,945 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:49,961 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:49,961 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:49,961 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:49,961 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:49,962 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,962 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,962 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:49,962 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:49,963 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:49,963 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:49,966 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38502 using 0 to output -3
+2026-08-29 08:39:50,002 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:54737/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:50,003 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:54737
+2026-08-29 08:39:50,066 - urllib3.connectionpool - DEBUG - http://localhost:54737 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:50,066 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5c8383bedf5a \u003Cunknown>\n#1 0x5c8383556499 \u003Cunknown>\n#2 0x5c83835954c7 \u003Cunknown>\n#3 0x5c8383590e5e \u003Cunknown>\n#4 0x5c83835e067e \u003Cunknown>\n#5 0x5c83835dfd6c \u003Cunknown>\n#6 0x5c838359f81b \u003Cunknown>\n#7 0x5c83835a0601 \u003Cunknown>\n#8 0x5c8383bb2120 \u003Cunknown>\n#9 0x5c8383bb079a \u003Cunknown>\n#10 0x5c8383b9b4e5 \u003Cunknown>\n#11 0x5c8383bb145a \u003Cunknown>\n#12 0x5c8383b847d0 \u003Cunknown>\n#13 0x5c8383bd9048 \u003Cunknown>\n#14 0x5c8383bd91e5 \u003Cunknown>\n#15 0x5c8383becae3 \u003Cunknown>\n#16 0x7398839aeaa4 \u003Cunknown>\n#17 0x739883a3bc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:50,067 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:50,097 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5c8383bedf5a <unknown>
+#1 0x5c8383556499 <unknown>
+#2 0x5c83835954c7 <unknown>
+#3 0x5c8383590e5e <unknown>
+#4 0x5c83835e067e <unknown>
+#5 0x5c83835dfd6c <unknown>
+#6 0x5c838359f81b <unknown>
+#7 0x5c83835a0601 <unknown>
+#8 0x5c8383bb2120 <unknown>
+#9 0x5c8383bb079a <unknown>
+#10 0x5c8383b9b4e5 <unknown>
+#11 0x5c8383bb145a <unknown>
+#12 0x5c8383b847d0 <unknown>
+#13 0x5c8383bd9048 <unknown>
+#14 0x5c8383bd91e5 <unknown>
+#15 0x5c8383becae3 <unknown>
+#16 0x7398839aeaa4 <unknown>
+#17 0x739883a3bc6c <unknown>
+
+2026-08-29 08:39:50,102 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:50,103 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:50,103 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:50,117 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:50,117 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:50,118 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,119 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38513 using 0 to output -3
+2026-08-29 08:39:50,160 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:51823/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:50,161 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:51823
+2026-08-29 08:39:50,228 - urllib3.connectionpool - DEBUG - http://localhost:51823 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:50,228 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5b41ea521f5a \u003Cunknown>\n#1 0x5b41e9e8a499 \u003Cunknown>\n#2 0x5b41e9ec94c7 \u003Cunknown>\n#3 0x5b41e9ec4e5e \u003Cunknown>\n#4 0x5b41e9f1467e \u003Cunknown>\n#5 0x5b41e9f13d6c \u003Cunknown>\n#6 0x5b41e9ed381b \u003Cunknown>\n#7 0x5b41e9ed4601 \u003Cunknown>\n#8 0x5b41ea4e6120 \u003Cunknown>\n#9 0x5b41ea4e479a \u003Cunknown>\n#10 0x5b41ea4cf4e5 \u003Cunknown>\n#11 0x5b41ea4e545a \u003Cunknown>\n#12 0x5b41ea4b87d0 \u003Cunknown>\n#13 0x5b41ea50d048 \u003Cunknown>\n#14 0x5b41ea50d1e5 \u003Cunknown>\n#15 0x5b41ea520ae3 \u003Cunknown>\n#16 0x7bfe5ee32aa4 \u003Cunknown>\n#17 0x7bfe5eebfc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:50,228 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:50,258 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5b41ea521f5a <unknown>
+#1 0x5b41e9e8a499 <unknown>
+#2 0x5b41e9ec94c7 <unknown>
+#3 0x5b41e9ec4e5e <unknown>
+#4 0x5b41e9f1467e <unknown>
+#5 0x5b41e9f13d6c <unknown>
+#6 0x5b41e9ed381b <unknown>
+#7 0x5b41e9ed4601 <unknown>
+#8 0x5b41ea4e6120 <unknown>
+#9 0x5b41ea4e479a <unknown>
+#10 0x5b41ea4cf4e5 <unknown>
+#11 0x5b41ea4e545a <unknown>
+#12 0x5b41ea4b87d0 <unknown>
+#13 0x5b41ea50d048 <unknown>
+#14 0x5b41ea50d1e5 <unknown>
+#15 0x5b41ea520ae3 <unknown>
+#16 0x7bfe5ee32aa4 <unknown>
+#17 0x7bfe5eebfc6c <unknown>
+
+2026-08-29 08:39:50,268 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:50,269 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:50,269 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:50,286 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:50,286 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:50,287 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:50,287 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:50,287 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,287 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,287 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:50,287 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:50,288 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:50,288 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,289 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38525 using 0 to output -3
+2026-08-29 08:39:50,322 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:60419/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:50,323 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:60419
+2026-08-29 08:39:50,385 - urllib3.connectionpool - DEBUG - http://localhost:60419 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:50,386 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x62c725763f5a \u003Cunknown>\n#1 0x62c7250cc499 \u003Cunknown>\n#2 0x62c72510b4c7 \u003Cunknown>\n#3 0x62c725106e5e \u003Cunknown>\n#4 0x62c72515667e \u003Cunknown>\n#5 0x62c725155d6c \u003Cunknown>\n#6 0x62c72511581b \u003Cunknown>\n#7 0x62c725116601 \u003Cunknown>\n#8 0x62c725728120 \u003Cunknown>\n#9 0x62c72572679a \u003Cunknown>\n#10 0x62c7257114e5 \u003Cunknown>\n#11 0x62c72572745a \u003Cunknown>\n#12 0x62c7256fa7d0 \u003Cunknown>\n#13 0x62c72574f048 \u003Cunknown>\n#14 0x62c72574f1e5 \u003Cunknown>\n#15 0x62c725762ae3 \u003Cunknown>\n#16 0x76f1c73b5aa4 \u003Cunknown>\n#17 0x76f1c7442c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:50,387 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:50,415 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x62c725763f5a <unknown>
+#1 0x62c7250cc499 <unknown>
+#2 0x62c72510b4c7 <unknown>
+#3 0x62c725106e5e <unknown>
+#4 0x62c72515667e <unknown>
+#5 0x62c725155d6c <unknown>
+#6 0x62c72511581b <unknown>
+#7 0x62c725116601 <unknown>
+#8 0x62c725728120 <unknown>
+#9 0x62c72572679a <unknown>
+#10 0x62c7257114e5 <unknown>
+#11 0x62c72572745a <unknown>
+#12 0x62c7256fa7d0 <unknown>
+#13 0x62c72574f048 <unknown>
+#14 0x62c72574f1e5 <unknown>
+#15 0x62c725762ae3 <unknown>
+#16 0x76f1c73b5aa4 <unknown>
+#17 0x76f1c7442c6c <unknown>
+
+2026-08-29 08:39:50,424 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:50,424 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:50,424 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:50,441 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:50,441 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:50,441 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:50,442 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:50,442 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,442 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,442 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:50,442 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:50,442 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:50,442 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,444 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38536 using 0 to output -3
+2026-08-29 08:39:50,486 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:46311/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:50,487 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:46311
+2026-08-29 08:39:50,549 - urllib3.connectionpool - DEBUG - http://localhost:46311 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:50,549 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x55df3c2f6f5a \u003Cunknown>\n#1 0x55df3bc5f499 \u003Cunknown>\n#2 0x55df3bc9e4c7 \u003Cunknown>\n#3 0x55df3bc99e5e \u003Cunknown>\n#4 0x55df3bce967e \u003Cunknown>\n#5 0x55df3bce8d6c \u003Cunknown>\n#6 0x55df3bca881b \u003Cunknown>\n#7 0x55df3bca9601 \u003Cunknown>\n#8 0x55df3c2bb120 \u003Cunknown>\n#9 0x55df3c2b979a \u003Cunknown>\n#10 0x55df3c2a44e5 \u003Cunknown>\n#11 0x55df3c2ba45a \u003Cunknown>\n#12 0x55df3c28d7d0 \u003Cunknown>\n#13 0x55df3c2e2048 \u003Cunknown>\n#14 0x55df3c2e21e5 \u003Cunknown>\n#15 0x55df3c2f5ae3 \u003Cunknown>\n#16 0x75ee5bb3faa4 \u003Cunknown>\n#17 0x75ee5bbccc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:50,550 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:50,585 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55df3c2f6f5a <unknown>
+#1 0x55df3bc5f499 <unknown>
+#2 0x55df3bc9e4c7 <unknown>
+#3 0x55df3bc99e5e <unknown>
+#4 0x55df3bce967e <unknown>
+#5 0x55df3bce8d6c <unknown>
+#6 0x55df3bca881b <unknown>
+#7 0x55df3bca9601 <unknown>
+#8 0x55df3c2bb120 <unknown>
+#9 0x55df3c2b979a <unknown>
+#10 0x55df3c2a44e5 <unknown>
+#11 0x55df3c2ba45a <unknown>
+#12 0x55df3c28d7d0 <unknown>
+#13 0x55df3c2e2048 <unknown>
+#14 0x55df3c2e21e5 <unknown>
+#15 0x55df3c2f5ae3 <unknown>
+#16 0x75ee5bb3faa4 <unknown>
+#17 0x75ee5bbccc6c <unknown>
+
+2026-08-29 08:39:50,592 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:50,593 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:50,593 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:50,610 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:50,610 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:50,610 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:50,610 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:50,610 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,611 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,611 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:50,611 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:50,611 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:50,611 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,612 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38547 using 0 to output -3
+2026-08-29 08:39:50,648 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:34275/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:50,650 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:34275
+2026-08-29 08:39:50,714 - urllib3.connectionpool - DEBUG - http://localhost:34275 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:50,714 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x61d457fd4f5a \u003Cunknown>\n#1 0x61d45793d499 \u003Cunknown>\n#2 0x61d45797c4c7 \u003Cunknown>\n#3 0x61d457977e5e \u003Cunknown>\n#4 0x61d4579c767e \u003Cunknown>\n#5 0x61d4579c6d6c \u003Cunknown>\n#6 0x61d45798681b \u003Cunknown>\n#7 0x61d457987601 \u003Cunknown>\n#8 0x61d457f99120 \u003Cunknown>\n#9 0x61d457f9779a \u003Cunknown>\n#10 0x61d457f824e5 \u003Cunknown>\n#11 0x61d457f9845a \u003Cunknown>\n#12 0x61d457f6b7d0 \u003Cunknown>\n#13 0x61d457fc0048 \u003Cunknown>\n#14 0x61d457fc01e5 \u003Cunknown>\n#15 0x61d457fd3ae3 \u003Cunknown>\n#16 0x7b54788cdaa4 \u003Cunknown>\n#17 0x7b547895ac6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:50,714 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:50,743 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x61d457fd4f5a <unknown>
+#1 0x61d45793d499 <unknown>
+#2 0x61d45797c4c7 <unknown>
+#3 0x61d457977e5e <unknown>
+#4 0x61d4579c767e <unknown>
+#5 0x61d4579c6d6c <unknown>
+#6 0x61d45798681b <unknown>
+#7 0x61d457987601 <unknown>
+#8 0x61d457f99120 <unknown>
+#9 0x61d457f9779a <unknown>
+#10 0x61d457f824e5 <unknown>
+#11 0x61d457f9845a <unknown>
+#12 0x61d457f6b7d0 <unknown>
+#13 0x61d457fc0048 <unknown>
+#14 0x61d457fc01e5 <unknown>
+#15 0x61d457fd3ae3 <unknown>
+#16 0x7b54788cdaa4 <unknown>
+#17 0x7b547895ac6c <unknown>
+
+2026-08-29 08:39:50,750 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:50,751 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:50,751 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:50,788 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:50,788 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:50,788 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:50,788 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:50,789 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,789 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,789 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:50,789 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:50,790 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:50,790 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,795 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38558 using 0 to output -3
+2026-08-29 08:39:50,853 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:54619/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:50,854 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:54619
+2026-08-29 08:39:50,920 - urllib3.connectionpool - DEBUG - http://localhost:54619 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:50,920 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5c2e2ae0ff5a \u003Cunknown>\n#1 0x5c2e2a778499 \u003Cunknown>\n#2 0x5c2e2a7b74c7 \u003Cunknown>\n#3 0x5c2e2a7b2e5e \u003Cunknown>\n#4 0x5c2e2a80267e \u003Cunknown>\n#5 0x5c2e2a801d6c \u003Cunknown>\n#6 0x5c2e2a7c181b \u003Cunknown>\n#7 0x5c2e2a7c2601 \u003Cunknown>\n#8 0x5c2e2add4120 \u003Cunknown>\n#9 0x5c2e2add279a \u003Cunknown>\n#10 0x5c2e2adbd4e5 \u003Cunknown>\n#11 0x5c2e2add345a \u003Cunknown>\n#12 0x5c2e2ada67d0 \u003Cunknown>\n#13 0x5c2e2adfb048 \u003Cunknown>\n#14 0x5c2e2adfb1e5 \u003Cunknown>\n#15 0x5c2e2ae0eae3 \u003Cunknown>\n#16 0x720a68be0aa4 \u003Cunknown>\n#17 0x720a68c6dc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:50,921 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:50,952 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5c2e2ae0ff5a <unknown>
+#1 0x5c2e2a778499 <unknown>
+#2 0x5c2e2a7b74c7 <unknown>
+#3 0x5c2e2a7b2e5e <unknown>
+#4 0x5c2e2a80267e <unknown>
+#5 0x5c2e2a801d6c <unknown>
+#6 0x5c2e2a7c181b <unknown>
+#7 0x5c2e2a7c2601 <unknown>
+#8 0x5c2e2add4120 <unknown>
+#9 0x5c2e2add279a <unknown>
+#10 0x5c2e2adbd4e5 <unknown>
+#11 0x5c2e2add345a <unknown>
+#12 0x5c2e2ada67d0 <unknown>
+#13 0x5c2e2adfb048 <unknown>
+#14 0x5c2e2adfb1e5 <unknown>
+#15 0x5c2e2ae0eae3 <unknown>
+#16 0x720a68be0aa4 <unknown>
+#17 0x720a68c6dc6c <unknown>
+
+2026-08-29 08:39:50,965 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:50,966 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:50,966 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:50,983 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:50,983 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:50,984 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:50,984 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:50,984 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,984 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,984 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:50,984 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:50,984 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:50,985 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:50,986 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38577 using 0 to output -3
+2026-08-29 08:39:51,016 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:36945/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:51,017 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:36945
+2026-08-29 08:39:51,080 - urllib3.connectionpool - DEBUG - http://localhost:36945 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:51,081 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x63d516492f5a \u003Cunknown>\n#1 0x63d515dfb499 \u003Cunknown>\n#2 0x63d515e3a4c7 \u003Cunknown>\n#3 0x63d515e35e5e \u003Cunknown>\n#4 0x63d515e8567e \u003Cunknown>\n#5 0x63d515e84d6c \u003Cunknown>\n#6 0x63d515e4481b \u003Cunknown>\n#7 0x63d515e45601 \u003Cunknown>\n#8 0x63d516457120 \u003Cunknown>\n#9 0x63d51645579a \u003Cunknown>\n#10 0x63d5164404e5 \u003Cunknown>\n#11 0x63d51645645a \u003Cunknown>\n#12 0x63d5164297d0 \u003Cunknown>\n#13 0x63d51647e048 \u003Cunknown>\n#14 0x63d51647e1e5 \u003Cunknown>\n#15 0x63d516491ae3 \u003Cunknown>\n#16 0x70fd0178daa4 \u003Cunknown>\n#17 0x70fd0181ac6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:51,082 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:51,110 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x63d516492f5a <unknown>
+#1 0x63d515dfb499 <unknown>
+#2 0x63d515e3a4c7 <unknown>
+#3 0x63d515e35e5e <unknown>
+#4 0x63d515e8567e <unknown>
+#5 0x63d515e84d6c <unknown>
+#6 0x63d515e4481b <unknown>
+#7 0x63d515e45601 <unknown>
+#8 0x63d516457120 <unknown>
+#9 0x63d51645579a <unknown>
+#10 0x63d5164404e5 <unknown>
+#11 0x63d51645645a <unknown>
+#12 0x63d5164297d0 <unknown>
+#13 0x63d51647e048 <unknown>
+#14 0x63d51647e1e5 <unknown>
+#15 0x63d516491ae3 <unknown>
+#16 0x70fd0178daa4 <unknown>
+#17 0x70fd0181ac6c <unknown>
+
+2026-08-29 08:39:51,117 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:51,118 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:51,118 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:51,132 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:51,132 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:51,133 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:51,133 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:51,133 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,133 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,133 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:51,133 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:51,134 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:51,134 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,135 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38588 using 0 to output -3
+2026-08-29 08:39:51,179 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:48283/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:51,180 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:48283
+2026-08-29 08:39:51,243 - urllib3.connectionpool - DEBUG - http://localhost:48283 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:51,244 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x58049bbbaf5a \u003Cunknown>\n#1 0x58049b523499 \u003Cunknown>\n#2 0x58049b5624c7 \u003Cunknown>\n#3 0x58049b55de5e \u003Cunknown>\n#4 0x58049b5ad67e \u003Cunknown>\n#5 0x58049b5acd6c \u003Cunknown>\n#6 0x58049b56c81b \u003Cunknown>\n#7 0x58049b56d601 \u003Cunknown>\n#8 0x58049bb7f120 \u003Cunknown>\n#9 0x58049bb7d79a \u003Cunknown>\n#10 0x58049bb684e5 \u003Cunknown>\n#11 0x58049bb7e45a \u003Cunknown>\n#12 0x58049bb517d0 \u003Cunknown>\n#13 0x58049bba6048 \u003Cunknown>\n#14 0x58049bba61e5 \u003Cunknown>\n#15 0x58049bbb9ae3 \u003Cunknown>\n#16 0x7cf4f0824aa4 \u003Cunknown>\n#17 0x7cf4f08b1c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:51,244 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:51,276 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x58049bbbaf5a <unknown>
+#1 0x58049b523499 <unknown>
+#2 0x58049b5624c7 <unknown>
+#3 0x58049b55de5e <unknown>
+#4 0x58049b5ad67e <unknown>
+#5 0x58049b5acd6c <unknown>
+#6 0x58049b56c81b <unknown>
+#7 0x58049b56d601 <unknown>
+#8 0x58049bb7f120 <unknown>
+#9 0x58049bb7d79a <unknown>
+#10 0x58049bb684e5 <unknown>
+#11 0x58049bb7e45a <unknown>
+#12 0x58049bb517d0 <unknown>
+#13 0x58049bba6048 <unknown>
+#14 0x58049bba61e5 <unknown>
+#15 0x58049bbb9ae3 <unknown>
+#16 0x7cf4f0824aa4 <unknown>
+#17 0x7cf4f08b1c6c <unknown>
+
+2026-08-29 08:39:51,281 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:51,282 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:51,282 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:51,298 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:51,299 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:51,299 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:51,299 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:51,299 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,300 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,300 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:51,300 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:51,301 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:51,301 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,302 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38600 using 0 to output -3
+2026-08-29 08:39:51,335 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:33709/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:51,336 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:33709
+2026-08-29 08:39:51,398 - urllib3.connectionpool - DEBUG - http://localhost:33709 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:51,399 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5624d31b4f5a \u003Cunknown>\n#1 0x5624d2b1d499 \u003Cunknown>\n#2 0x5624d2b5c4c7 \u003Cunknown>\n#3 0x5624d2b57e5e \u003Cunknown>\n#4 0x5624d2ba767e \u003Cunknown>\n#5 0x5624d2ba6d6c \u003Cunknown>\n#6 0x5624d2b6681b \u003Cunknown>\n#7 0x5624d2b67601 \u003Cunknown>\n#8 0x5624d3179120 \u003Cunknown>\n#9 0x5624d317779a \u003Cunknown>\n#10 0x5624d31624e5 \u003Cunknown>\n#11 0x5624d317845a \u003Cunknown>\n#12 0x5624d314b7d0 \u003Cunknown>\n#13 0x5624d31a0048 \u003Cunknown>\n#14 0x5624d31a01e5 \u003Cunknown>\n#15 0x5624d31b3ae3 \u003Cunknown>\n#16 0x78edabd92aa4 \u003Cunknown>\n#17 0x78edabe1fc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:51,399 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:51,425 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5624d31b4f5a <unknown>
+#1 0x5624d2b1d499 <unknown>
+#2 0x5624d2b5c4c7 <unknown>
+#3 0x5624d2b57e5e <unknown>
+#4 0x5624d2ba767e <unknown>
+#5 0x5624d2ba6d6c <unknown>
+#6 0x5624d2b6681b <unknown>
+#7 0x5624d2b67601 <unknown>
+#8 0x5624d3179120 <unknown>
+#9 0x5624d317779a <unknown>
+#10 0x5624d31624e5 <unknown>
+#11 0x5624d317845a <unknown>
+#12 0x5624d314b7d0 <unknown>
+#13 0x5624d31a0048 <unknown>
+#14 0x5624d31a01e5 <unknown>
+#15 0x5624d31b3ae3 <unknown>
+#16 0x78edabd92aa4 <unknown>
+#17 0x78edabe1fc6c <unknown>
+
+2026-08-29 08:39:51,434 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:51,434 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:51,434 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:51,452 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:51,452 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:51,452 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:51,452 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:51,452 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,453 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,453 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:51,453 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:51,453 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:51,453 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,454 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38611 using 0 to output -3
+2026-08-29 08:39:51,495 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:53447/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:51,496 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:53447
+2026-08-29 08:39:51,558 - urllib3.connectionpool - DEBUG - http://localhost:53447 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:51,559 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x56550bba9f5a \u003Cunknown>\n#1 0x56550b512499 \u003Cunknown>\n#2 0x56550b5514c7 \u003Cunknown>\n#3 0x56550b54ce5e \u003Cunknown>\n#4 0x56550b59c67e \u003Cunknown>\n#5 0x56550b59bd6c \u003Cunknown>\n#6 0x56550b55b81b \u003Cunknown>\n#7 0x56550b55c601 \u003Cunknown>\n#8 0x56550bb6e120 \u003Cunknown>\n#9 0x56550bb6c79a \u003Cunknown>\n#10 0x56550bb574e5 \u003Cunknown>\n#11 0x56550bb6d45a \u003Cunknown>\n#12 0x56550bb407d0 \u003Cunknown>\n#13 0x56550bb95048 \u003Cunknown>\n#14 0x56550bb951e5 \u003Cunknown>\n#15 0x56550bba8ae3 \u003Cunknown>\n#16 0x7d4f388ebaa4 \u003Cunknown>\n#17 0x7d4f38978c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:51,559 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:51,596 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x56550bba9f5a <unknown>
+#1 0x56550b512499 <unknown>
+#2 0x56550b5514c7 <unknown>
+#3 0x56550b54ce5e <unknown>
+#4 0x56550b59c67e <unknown>
+#5 0x56550b59bd6c <unknown>
+#6 0x56550b55b81b <unknown>
+#7 0x56550b55c601 <unknown>
+#8 0x56550bb6e120 <unknown>
+#9 0x56550bb6c79a <unknown>
+#10 0x56550bb574e5 <unknown>
+#11 0x56550bb6d45a <unknown>
+#12 0x56550bb407d0 <unknown>
+#13 0x56550bb95048 <unknown>
+#14 0x56550bb951e5 <unknown>
+#15 0x56550bba8ae3 <unknown>
+#16 0x7d4f388ebaa4 <unknown>
+#17 0x7d4f38978c6c <unknown>
+
+2026-08-29 08:39:51,601 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:51,601 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:51,602 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:51,616 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:51,617 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:51,617 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:51,617 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:51,617 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,617 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,617 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:51,617 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:51,618 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:51,618 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,621 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38622 using 0 to output -3
+2026-08-29 08:39:51,655 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:34885/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:51,656 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:34885
+2026-08-29 08:39:51,720 - urllib3.connectionpool - DEBUG - http://localhost:34885 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:51,720 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x60a033597f5a \u003Cunknown>\n#1 0x60a032f00499 \u003Cunknown>\n#2 0x60a032f3f4c7 \u003Cunknown>\n#3 0x60a032f3ae5e \u003Cunknown>\n#4 0x60a032f8a67e \u003Cunknown>\n#5 0x60a032f89d6c \u003Cunknown>\n#6 0x60a032f4981b \u003Cunknown>\n#7 0x60a032f4a601 \u003Cunknown>\n#8 0x60a03355c120 \u003Cunknown>\n#9 0x60a03355a79a \u003Cunknown>\n#10 0x60a0335454e5 \u003Cunknown>\n#11 0x60a03355b45a \u003Cunknown>\n#12 0x60a03352e7d0 \u003Cunknown>\n#13 0x60a033583048 \u003Cunknown>\n#14 0x60a0335831e5 \u003Cunknown>\n#15 0x60a033596ae3 \u003Cunknown>\n#16 0x75edfc3feaa4 \u003Cunknown>\n#17 0x75edfc48bc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:51,721 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:51,747 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x60a033597f5a <unknown>
+#1 0x60a032f00499 <unknown>
+#2 0x60a032f3f4c7 <unknown>
+#3 0x60a032f3ae5e <unknown>
+#4 0x60a032f8a67e <unknown>
+#5 0x60a032f89d6c <unknown>
+#6 0x60a032f4981b <unknown>
+#7 0x60a032f4a601 <unknown>
+#8 0x60a03355c120 <unknown>
+#9 0x60a03355a79a <unknown>
+#10 0x60a0335454e5 <unknown>
+#11 0x60a03355b45a <unknown>
+#12 0x60a03352e7d0 <unknown>
+#13 0x60a033583048 <unknown>
+#14 0x60a0335831e5 <unknown>
+#15 0x60a033596ae3 <unknown>
+#16 0x75edfc3feaa4 <unknown>
+#17 0x75edfc48bc6c <unknown>
+
+2026-08-29 08:39:51,752 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:51,752 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:51,753 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:51,770 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:51,770 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:51,770 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:51,770 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:51,771 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,771 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,771 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:51,771 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:51,771 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:51,771 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,774 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38633 using 0 to output -3
+2026-08-29 08:39:51,811 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:51287/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:51,812 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:51287
+2026-08-29 08:39:51,880 - urllib3.connectionpool - DEBUG - http://localhost:51287 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:51,880 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x5fe03a436f5a \u003Cunknown>\n#1 0x5fe039d9f499 \u003Cunknown>\n#2 0x5fe039dde4c7 \u003Cunknown>\n#3 0x5fe039dd9e5e \u003Cunknown>\n#4 0x5fe039e2967e \u003Cunknown>\n#5 0x5fe039e28d6c \u003Cunknown>\n#6 0x5fe039de881b \u003Cunknown>\n#7 0x5fe039de9601 \u003Cunknown>\n#8 0x5fe03a3fb120 \u003Cunknown>\n#9 0x5fe03a3f979a \u003Cunknown>\n#10 0x5fe03a3e44e5 \u003Cunknown>\n#11 0x5fe03a3fa45a \u003Cunknown>\n#12 0x5fe03a3cd7d0 \u003Cunknown>\n#13 0x5fe03a422048 \u003Cunknown>\n#14 0x5fe03a4221e5 \u003Cunknown>\n#15 0x5fe03a435ae3 \u003Cunknown>\n#16 0x7f5974dc3aa4 \u003Cunknown>\n#17 0x7f5974e50c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:51,881 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:51,928 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5fe03a436f5a <unknown>
+#1 0x5fe039d9f499 <unknown>
+#2 0x5fe039dde4c7 <unknown>
+#3 0x5fe039dd9e5e <unknown>
+#4 0x5fe039e2967e <unknown>
+#5 0x5fe039e28d6c <unknown>
+#6 0x5fe039de881b <unknown>
+#7 0x5fe039de9601 <unknown>
+#8 0x5fe03a3fb120 <unknown>
+#9 0x5fe03a3f979a <unknown>
+#10 0x5fe03a3e44e5 <unknown>
+#11 0x5fe03a3fa45a <unknown>
+#12 0x5fe03a3cd7d0 <unknown>
+#13 0x5fe03a422048 <unknown>
+#14 0x5fe03a4221e5 <unknown>
+#15 0x5fe03a435ae3 <unknown>
+#16 0x7f5974dc3aa4 <unknown>
+#17 0x7f5974e50c6c <unknown>
+
+2026-08-29 08:39:51,938 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:51,939 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:51,939 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:51,955 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:51,955 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:51,956 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:51,956 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:51,956 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,956 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,956 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:51,956 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:51,956 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:51,957 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:51,959 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38650 using 0 to output -3
+2026-08-29 08:39:51,998 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:49147/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:51,998 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:49147
+2026-08-29 08:39:52,061 - urllib3.connectionpool - DEBUG - http://localhost:49147 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:52,062 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x580ef5e4df5a \u003Cunknown>\n#1 0x580ef57b6499 \u003Cunknown>\n#2 0x580ef57f54c7 \u003Cunknown>\n#3 0x580ef57f0e5e \u003Cunknown>\n#4 0x580ef584067e \u003Cunknown>\n#5 0x580ef583fd6c \u003Cunknown>\n#6 0x580ef57ff81b \u003Cunknown>\n#7 0x580ef5800601 \u003Cunknown>\n#8 0x580ef5e12120 \u003Cunknown>\n#9 0x580ef5e1079a \u003Cunknown>\n#10 0x580ef5dfb4e5 \u003Cunknown>\n#11 0x580ef5e1145a \u003Cunknown>\n#12 0x580ef5de47d0 \u003Cunknown>\n#13 0x580ef5e39048 \u003Cunknown>\n#14 0x580ef5e391e5 \u003Cunknown>\n#15 0x580ef5e4cae3 \u003Cunknown>\n#16 0x79fff5d94aa4 \u003Cunknown>\n#17 0x79fff5e21c6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:52,063 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:52,101 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x580ef5e4df5a <unknown>
+#1 0x580ef57b6499 <unknown>
+#2 0x580ef57f54c7 <unknown>
+#3 0x580ef57f0e5e <unknown>
+#4 0x580ef584067e <unknown>
+#5 0x580ef583fd6c <unknown>
+#6 0x580ef57ff81b <unknown>
+#7 0x580ef5800601 <unknown>
+#8 0x580ef5e12120 <unknown>
+#9 0x580ef5e1079a <unknown>
+#10 0x580ef5dfb4e5 <unknown>
+#11 0x580ef5e1145a <unknown>
+#12 0x580ef5de47d0 <unknown>
+#13 0x580ef5e39048 <unknown>
+#14 0x580ef5e391e5 <unknown>
+#15 0x580ef5e4cae3 <unknown>
+#16 0x79fff5d94aa4 <unknown>
+#17 0x79fff5e21c6c <unknown>
+
+2026-08-29 08:39:52,106 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:52,107 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:52,107 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:52,121 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:52,121 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:52,122 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:52,122 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:52,122 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:52,122 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:52,122 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:52,122 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:52,123 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:52,123 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:52,124 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38661 using 0 to output -3
+2026-08-29 08:39:52,171 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:53933/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:52,171 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:53933
+2026-08-29 08:39:52,237 - urllib3.connectionpool - DEBUG - http://localhost:53933 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:52,238 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x557187d58f5a \u003Cunknown>\n#1 0x5571876c1499 \u003Cunknown>\n#2 0x5571877004c7 \u003Cunknown>\n#3 0x5571876fbe5e \u003Cunknown>\n#4 0x55718774b67e \u003Cunknown>\n#5 0x55718774ad6c \u003Cunknown>\n#6 0x55718770a81b \u003Cunknown>\n#7 0x55718770b601 \u003Cunknown>\n#8 0x557187d1d120 \u003Cunknown>\n#9 0x557187d1b79a \u003Cunknown>\n#10 0x557187d064e5 \u003Cunknown>\n#11 0x557187d1c45a \u003Cunknown>\n#12 0x557187cef7d0 \u003Cunknown>\n#13 0x557187d44048 \u003Cunknown>\n#14 0x557187d441e5 \u003Cunknown>\n#15 0x557187d57ae3 \u003Cunknown>\n#16 0x7fa1945ceaa4 \u003Cunknown>\n#17 0x7fa19465bc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:52,238 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:52,276 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x557187d58f5a <unknown>
+#1 0x5571876c1499 <unknown>
+#2 0x5571877004c7 <unknown>
+#3 0x5571876fbe5e <unknown>
+#4 0x55718774b67e <unknown>
+#5 0x55718774ad6c <unknown>
+#6 0x55718770a81b <unknown>
+#7 0x55718770b601 <unknown>
+#8 0x557187d1d120 <unknown>
+#9 0x557187d1b79a <unknown>
+#10 0x557187d064e5 <unknown>
+#11 0x557187d1c45a <unknown>
+#12 0x557187cef7d0 <unknown>
+#13 0x557187d44048 <unknown>
+#14 0x557187d441e5 <unknown>
+#15 0x557187d57ae3 <unknown>
+#16 0x7fa1945ceaa4 <unknown>
+#17 0x7fa19465bc6c <unknown>
+
+2026-08-29 08:39:52,282 - pytest_bdd.scenario - DEBUG - Adding providers for fixture 'pytestbdd_stepimpl_given_User navigates to MakeMyTrip homepage': [<FixtureDef argname='pytestbdd_stepdef_given_User navigates to MakeMyTrip homepage' scope='function' baseid='tests/step_definitions.py'>]
+2026-08-29 08:39:52,283 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager
+2026-08-29 08:39:52,283 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: /usr/local/python/3.12.1/lib/python3.12/site-packages/selenium/webdriver/common/linux/selenium-manager --browser chrome --debug --language-binding python --output json
+2026-08-29 08:39:52,297 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-08-29 08:39:52,299 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in PATH
+2026-08-29 08:39:52,299 - selenium.webdriver.common.selenium_manager - DEBUG - chrome not found in the system
+2026-08-29 08:39:52,302 - selenium.webdriver.common.selenium_manager - DEBUG - Required browser: chrome 152.0.7977.64
+2026-08-29 08:39:52,302 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 already exists at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:52,302 - selenium.webdriver.common.selenium_manager - DEBUG - chrome 152.0.7977.64 is available at /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:52,302 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 152.0.7977.64
+2026-08-29 08:39:52,302 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 152.0.7977.64 already in the cache
+2026-08-29 08:39:52,303 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: /home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver
+2026-08-29 08:39:52,303 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: /home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome
+2026-08-29 08:39:52,306 - selenium.webdriver.common.service - DEBUG - Started executable: `/home/codespace/.cache/selenium/chromedriver/linux64/152.0.7977.64/chromedriver` in a child process with pid: 38673 using 0 to output -3
+2026-08-29 08:39:52,337 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:55763/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': '/home/codespace/.cache/selenium/chrome/linux64/152.0.7977.64/chrome', 'args': ['--start-maximized', '--disable-blink-features=AutomationControlled', '--no-sandbox', '--disable-dev-shm-usage']}}}}
+2026-08-29 08:39:52,337 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:55763
+2026-08-29 08:39:52,400 - urllib3.connectionpool - DEBUG - http://localhost:55763 "POST /session HTTP/1.1" 500 0
+2026-08-29 08:39:52,400 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.","stacktrace":"#0 0x6380870a4f5a \u003Cunknown>\n#1 0x638086a0d499 \u003Cunknown>\n#2 0x638086a4c4c7 \u003Cunknown>\n#3 0x638086a47e5e \u003Cunknown>\n#4 0x638086a9767e \u003Cunknown>\n#5 0x638086a96d6c \u003Cunknown>\n#6 0x638086a5681b \u003Cunknown>\n#7 0x638086a57601 \u003Cunknown>\n#8 0x638087069120 \u003Cunknown>\n#9 0x63808706779a \u003Cunknown>\n#10 0x6380870524e5 \u003Cunknown>\n#11 0x63808706845a \u003Cunknown>\n#12 0x63808703b7d0 \u003Cunknown>\n#13 0x638087090048 \u003Cunknown>\n#14 0x6380870901e5 \u003Cunknown>\n#15 0x6380870a3ae3 \u003Cunknown>\n#16 0x71f331170aa4 \u003Cunknown>\n#17 0x71f3311fdc6c \u003Cunknown>\n"}} | headers=HTTPHeaderDict({'Content-Length': '791', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-08-29 08:39:52,401 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-08-29 08:39:52,431 - conftest - ERROR - Error initializing Chrome WebDriver: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x6380870a4f5a <unknown>
+#1 0x638086a0d499 <unknown>
+#2 0x638086a4c4c7 <unknown>
+#3 0x638086a47e5e <unknown>
+#4 0x638086a9767e <unknown>
+#5 0x638086a96d6c <unknown>
+#6 0x638086a5681b <unknown>
+#7 0x638086a57601 <unknown>
+#8 0x638087069120 <unknown>
+#9 0x63808706779a <unknown>
+#10 0x6380870524e5 <unknown>
+#11 0x63808706845a <unknown>
+#12 0x63808703b7d0 <unknown>
+#13 0x638087090048 <unknown>
+#14 0x6380870901e5 <unknown>
+#15 0x6380870a3ae3 <unknown>
+#16 0x71f331170aa4 <unknown>
+#17 0x71f3311fdc6c <unknown>
+

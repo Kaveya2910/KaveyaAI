@@ -1,2 +1,0 @@
-# KaveyaAI
-AIscaleUP porject
